@@ -75,6 +75,82 @@ Dollar General, or the SEC.
 
 The financial analysis is for educational purposes only
 and does not constitute investment advice.
+qq
+## Local Development Setup
+
+### Prerequisites
+
+- Python 3.12
+- Git
+- VS Code (recommended)
+
+### 1. Cloning the repository
+
+```bash
+git clone https://github.com/JarirTech/retail-financial-intelligence-platform.git
+cd retail-financial-intelligence-platform
+```
+
+### 2. Creating a virtual environment
+
+```bash
+python -m venv .venv
+```
+
+### 3. Activating the virtual environment
+
+Windows (Git Bash):
+
+```bash
+source .venv/Scripts/activate
+```
+
+macOS/Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+### 4. Installing dependencies
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+### 5. Configuring environment variables
+
+```bash
+cp .env.example .env
+```
+
+Add the required credentials to the `.env` file when needed.
+
+Never commit sensitive information to GitHub.
+
+### 6. Running automated tests
+
+```bash
+python -m pytest
+```
+
+The initial smoke tests verify:
+
+- Python version compatibility.
+- Required package imports.
+- Required configuration files.
+
+### 7. Checking dependency compatibility
+
+```bash
+python -m pip check
+```
+
+Expected result:
+
+```text
+No broken requirements found.
+```
 
 ## Author
 
