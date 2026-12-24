@@ -151,7 +151,36 @@ Expected result:
 ```text
 No broken requirements found.
 ```
+## Continuous Integration (CI)
 
+This project uses GitHub Actions to automatically validate code changes and maintain code quality.
+
+### Workflow Triggers
+
+The CI workflow runs when:
+
+- Changes are pushed to the main branch.
+- A pull request targeting the main branch is opened, reopened, or updated.
+
+### Quality Gates
+
+The workflow performs the following steps:
+
+1. Checking out the repository.
+2. Setting up Python 3.12.
+3. Installing project dependencies.
+4. Checking dependency compatibility.
+5. Running automated tests with pytest.
+
+If any of these steps fail, the workflow reports a failure.
+
+### Workflow Configuration
+
+The workflow is defined in:
+
+`.github/workflows/ci.yml`
+
+Workflow results can be viewed in the Actions tab of the GitHub repository.
 ## Author
 
 
